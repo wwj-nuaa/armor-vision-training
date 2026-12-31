@@ -1,0 +1,5 @@
+path: ./v2/data
+train: images/train
+val: images/val
+kpt_shape: [4, 2]
+names: [red, blue]

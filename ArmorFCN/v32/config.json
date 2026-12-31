@@ -1,0 +1,7 @@
+{
+  "width": 960,
+  "height": 416,
+  "threads": 10,
+  "spinning": 0,
+  "gpu": "fp16"
+}
