@@ -1,8 +1,31 @@
 # 装甲板视觉模型训练与部署
 
-从红蓝装甲板视频中定位四个角点、判断颜色并识别 **1、3、4、7**。本项目保存了 YOLO 双模型和 ArmorFCN 两条实验线，包含检查点、推理权重、使用方法与评测报告。数字分类器只在四类中选择，遇到其他号码也可能给出高分。
+[功能测试与历史评测](reports/README.md) · [基础版下载](https://github.com/wwj-nuaa/armor-vision-training/releases/tag/models-v1) · [扩展版下载](https://github.com/wwj-nuaa/armor-vision-training/releases/tag/models-v2)
 
-## [下载 12 个独立推理包](https://github.com/wwj-nuaa/armor-vision-training/releases/tag/models-v1)
+公开提供 **22 个推理包**。只需检测红蓝装甲板可选 Armor-P2，普通 CPU 读数字可从 ArmorFCN V2.2 Lite 开始。需要十点与姿态时可用 K10-ONNX，Intel 核显可试 K10 V4.2。数字分类仅支持 1、3、4、7。不同包可能共享权重。
+
+## 扩展版 · 10 个推理包
+
+解压后按包内「使用指南.md」运行。除 K10-ONNX 外，表中 K10 运行包需要 Intel 核显和对应驱动。Fast10 使用 Windows x64、AVX2 和 VC++ 运行库。[查看各配置实测结果](reports/extended.md)。
+
+| ZIP 直接下载 | 用途 |
+|---|---|
+| [ArmorVision](https://github.com/wwj-nuaa/armor-vision-training/releases/download/models-v2/ArmorVision.zip) | 检测、颜色与数字识别，CPU 或 CUDA |
+| [Armor-P2](https://github.com/wwj-nuaa/armor-vision-training/releases/download/models-v2/Armor-P2.zip) | 红蓝装甲板框检测，不读数字 |
+| [Fast10](https://github.com/wwj-nuaa/armor-vision-training/releases/download/models-v2/Fast10.zip) | Windows x64 CPU 加速，10 种配置和 8 种 P95 配置 |
+| [K10-ONNX](https://github.com/wwj-nuaa/armor-vision-training/releases/download/models-v2/K10-ONNX.zip) | 十点定位与单帧姿态，CPU |
+| [K10-OpenVINO](https://github.com/wwj-nuaa/armor-vision-training/releases/download/models-v2/K10-OpenVINO.zip) | Intel 核显整图与分段推理 |
+| [K10-Lite](https://github.com/wwj-nuaa/armor-vision-training/releases/download/models-v2/K10-Lite.zip) | 轻量十点模型，含基础与增强版 |
+| [K10-Lite-ESEKF](https://github.com/wwj-nuaa/armor-vision-training/releases/download/models-v2/K10-Lite-ESEKF.zip) | 连续视频姿态滤波 |
+| [K10-V4](https://github.com/wwj-nuaa/armor-vision-training/releases/download/models-v2/K10-V4.zip) | 十点定位、跟踪与姿态 |
+| [K10-V41](https://github.com/wwj-nuaa/armor-vision-training/releases/download/models-v2/K10-V41.zip) | V4.1 边缘拟合与十点修正 |
+| [K10-V42](https://github.com/wwj-nuaa/armor-vision-training/releases/download/models-v2/K10-V42.zip) | V4.2 窄侧视补检和小目标识别 |
+
+[K10 训练权重](https://github.com/wwj-nuaa/armor-vision-training/releases/download/models-v2/K10-Checkpoints.zip) · [中间检查点与初始权重](https://github.com/wwj-nuaa/armor-vision-training/releases/download/models-v2/Training-Extras.zip) · [SHA-256 清单](https://github.com/wwj-nuaa/armor-vision-training/releases/download/models-v2/SHA256SUMS.txt)
+
+训练归档与推理包分开下载，文件用途见[扩展权重索引](reports/weights.md)。下方训练说明适用于基础版。
+
+## [基础版 · 12 个独立推理包](https://github.com/wwj-nuaa/armor-vision-training/releases/tag/models-v1)
 
 以下 12 个版本均已通过 Windows CPU 推理抽测。无需登录 GitHub，按版本下载一个 ZIP，解压后阅读包内 README。Python 包附带 requirements.txt 和独立入口。下文的源码命令适用于完整仓库。
 
