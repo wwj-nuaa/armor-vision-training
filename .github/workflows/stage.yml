@@ -1,0 +1,50 @@
+name: Stage verified platform downloads
+on:
+  workflow_dispatch:
+    inputs:
+      tested_run:
+        description: Successful platforms.yml run ID
+        required: true
+        type: string
+permissions:
+  actions: read
+  contents: write
+jobs:
+  stage:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-22.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: reports/platforms
+      - name: Check run identity
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN_ID: ${{ inputs.tested_run }}
+        run: |
+          [[ "$RUN_ID" =~ ^[0-9]+$ ]]
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/$RUN_ID" | jq -e '.path == ".github/workflows/platforms.yml" and .event == "workflow_dispatch" and .head_branch == "main" and .conclusion == "success"'
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: ${{ inputs.tested_run }}
+          pattern: packages-*
+          merge-multiple: true
+          path: packages
+      - name: Verify packages and upload to the unpublished release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          cd packages
+          test "$(find . -maxdepth 1 -name '*.zip' | wc -l)" -eq 44
+          test "$(wc -l < ../reports/platforms/SHA256SUMS.txt)" -eq 44
+          sha256sum --check --strict ../reports/platforms/SHA256SUMS.txt
+          id=$(gh api "repos/$GITHUB_REPOSITORY/releases" --jq '.[] | select(.tag_name=="platforms-v1" and .draft==true) | .id')
+          [[ "$id" =~ ^[0-9]+$ ]]
+          for file in *.zip; do
+            [[ "$file" =~ ^[a-zA-Z0-9_.-]+\.zip$ ]]
+            gh api -X POST -H 'Content-Type: application/zip' --input "$file" "https://uploads.github.com/repos/$GITHUB_REPOSITORY/releases/$id/assets?name=$file" --jq '.name'
+          done
