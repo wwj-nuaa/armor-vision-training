@@ -18,6 +18,10 @@ def native(video, dest, mode):
     fps = cap.get(cv2.CAP_PROP_FPS) or 60
     if os.name == 'nt':
         exe = ROOT / 'win64/lite_cli.exe'
+        if NAME == 'Lite120' and mode != 'fp32':
+            # Keep quantized CPU kernels on the x64 AVX2 baseline.
+            os.environ['ONEDNN_MAX_CPU_ISA'] = 'AVX2'
+            os.environ['DNNL_MAX_CPU_ISA'] = 'AVX2'
     else:
         import openvino
         exe = ROOT / 'linux/lite_cli'
@@ -39,6 +43,8 @@ def native(video, dest, mode):
                     raise ValueError('Expected 3840x2160 or 1440x1080')
                 proc.stdin.write(frame.tobytes())
                 count += 1
+        except BrokenPipeError as exc:
+            raise RuntimeError(f'Native exit 0x{proc.wait():08x} after {count} frames') from exc
         finally:
             cap.release()
             proc.stdin.close()
