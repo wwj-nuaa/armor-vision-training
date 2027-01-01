@@ -1,5 +1,9 @@
 # 装甲板视觉模型训练与部署
 
+**[按模型选择 Windows 或 Ubuntu 22.04 运行包](reports/platforms.md)** · [安装和使用说明](portability/README.md) · [跨平台 Release](https://github.com/wwj-nuaa/armor-vision-training/releases/tag/platforms-v1)
+
+新用户请从上方表格选择模型和系统。22 个模型均提供 x64 CPU 版，解压后按包内 README 安装 Python 3.11 依赖，用 `python run_model.py input.mp4 result.jsonl` 推理。K10 跨平台版无需 Intel 核显。下方基础版与扩展版保留原始接口、硬件要求和训练资料。
+
 [功能测试与历史评测](reports/README.md) · [基础版下载](https://github.com/wwj-nuaa/armor-vision-training/releases/tag/models-v1) · [扩展版下载](https://github.com/wwj-nuaa/armor-vision-training/releases/tag/models-v2)
 
 公开提供 **22 个推理包**。只需检测红蓝装甲板可选 Armor-P2，普通 CPU 读数字可从 ArmorFCN V2.2 Lite 开始。需要十点与姿态时可用 K10-ONNX，Intel 核显可试 K10 V4.2。数字分类仅支持 1、3、4、7。不同包可能共享权重。

@@ -1,0 +1,405 @@
+{
+  "platform": "Windows-x64",
+  "os": "Windows-10-10.0.20348-SP0",
+  "python": "3.11.9",
+  "frames": 8,
+  "video_sha256": "29eb65d91bc65b249ec782ae3df7825c312f68765cbf2a4b37393eda751c7e6f",
+  "packages": {
+    "Armor-P2": {
+      "file": "Armor-P2-Windows-x64.zip",
+      "sha256": "3953c29a386e8a7215d6b228f6d98f0a3f4efe7cb95f82cc1efc5cb21a849dc0",
+      "tests": [
+        {
+          "args": "default",
+          "status": "pass",
+          "hits": 8,
+          "boxes": 8
+        }
+      ]
+    },
+    "ArmorFCN-V2": {
+      "file": "ArmorFCN-V2-Windows-x64.zip",
+      "sha256": "5afac84dd3c58af4a8f75af2db02174c20158b51a483d5adbba9438bc0e0b804",
+      "tests": [
+        {
+          "args": "default",
+          "status": "pass",
+          "hits": 8,
+          "boxes": 15
+        }
+      ]
+    },
+    "ArmorFCN-V2.1": {
+      "file": "ArmorFCN-V2.1-Windows-x64.zip",
+      "sha256": "fa00da32b5a17c393d255549aa210549e99605fb0b92dc99bd92bf1cb4a3a176",
+      "tests": [
+        {
+          "args": "default",
+          "status": "pass",
+          "hits": 8,
+          "boxes": 15
+        }
+      ]
+    },
+    "ArmorFCN-V2.2-Lite": {
+      "file": "ArmorFCN-V2.2-Lite-Windows-x64.zip",
+      "sha256": "5afa8215d4f2bb63bbeba8d2a8a1ad56b0244990275aa92c936600698c75759d",
+      "tests": [
+        {
+          "args": "default",
+          "status": "pass",
+          "hits": 8,
+          "boxes": 13
+        }
+      ]
+    },
+    "ArmorFCN-V2.2-S": {
+      "file": "ArmorFCN-V2.2-S-Windows-x64.zip",
+      "sha256": "004a98159414bdd9a276c0a01e76536e793616a63e464bc6e9bf03ee06ba56c5",
+      "tests": [
+        {
+          "args": "default",
+          "status": "pass",
+          "hits": 8,
+          "boxes": 16
+        }
+      ]
+    },
+    "ArmorFCN-V3-B": {
+      "file": "ArmorFCN-V3-B-Windows-x64.zip",
+      "sha256": "5977c3ee6490860eba07385c36f26318902a8c1a0dc36d2b4115711572b23772",
+      "tests": [
+        {
+          "args": "default",
+          "status": "pass",
+          "hits": 8,
+          "boxes": 15
+        }
+      ]
+    },
+    "ArmorFCN-V3.1": {
+      "file": "ArmorFCN-V3.1-Windows-x64.zip",
+      "sha256": "eb5fef6561aa266f440c09ae832a9f92f5d4dc393d8cec9f5dec67e000487a84",
+      "tests": [
+        {
+          "args": "default",
+          "status": "pass",
+          "hits": 8,
+          "boxes": 15
+        }
+      ]
+    },
+    "ArmorFCN-V3.2": {
+      "file": "ArmorFCN-V3.2-Windows-x64.zip",
+      "sha256": "51d74e850e2a9dde5285564c28fcf9f81e71f85f3662b39d77ff013d144fe17f",
+      "tests": [
+        {
+          "args": "default",
+          "status": "pass",
+          "hits": 8,
+          "boxes": 15
+        }
+      ]
+    },
+    "ArmorVision": {
+      "file": "ArmorVision-Windows-x64.zip",
+      "sha256": "4641770fa4bf7e908b2e37f1f0eaebc0c969da7621627d5d69c33badb1afca3e",
+      "tests": [
+        {
+          "args": "default",
+          "status": "pass",
+          "hits": 8,
+          "boxes": 16
+        }
+      ]
+    },
+    "Dual-V1": {
+      "file": "Dual-V1-Windows-x64.zip",
+      "sha256": "9e49438384347211a70e756115011d50260da5f053bf5efe505fac78f6535a0c",
+      "tests": [
+        {
+          "args": "default",
+          "status": "pass",
+          "hits": 8,
+          "boxes": 16
+        }
+      ]
+    },
+    "Dual-V2": {
+      "file": "Dual-V2-Windows-x64.zip",
+      "sha256": "8872e3167e5ba53c18f8ffc091faf503862db28edb55d6dc05fdafbd708bf040",
+      "tests": [
+        {
+          "args": "default",
+          "status": "pass",
+          "hits": 8,
+          "boxes": 16
+        }
+      ]
+    },
+    "Dual-V3": {
+      "file": "Dual-V3-Windows-x64.zip",
+      "sha256": "5145fa68931f321cd92ee4aa9a0d027a11c2789678a983ea3ca05d64d135699e",
+      "tests": [
+        {
+          "args": "default",
+          "status": "pass",
+          "hits": 8,
+          "boxes": 16
+        }
+      ]
+    },
+    "Fast10": {
+      "file": "Fast10-Windows-x64.zip",
+      "sha256": "8fd2714249cc4f5878ac4b17b3aff4276f2dc9beeae3a5c24fbed980b6d4c8e3",
+      "tests": [
+        {
+          "args": "--model Lite",
+          "status": "pass",
+          "hits": 8,
+          "boxes": 13
+        },
+        {
+          "args": "--model S",
+          "status": "pass",
+          "hits": 8,
+          "boxes": 16
+        },
+        {
+          "args": "--model Dual1",
+          "status": "pass",
+          "hits": 8,
+          "boxes": 16
+        },
+        {
+          "args": "--model Dual1 --p95",
+          "status": "pass",
+          "hits": 8,
+          "boxes": 16
+        },
+        {
+          "args": "--model Dual2",
+          "status": "pass",
+          "hits": 8,
+          "boxes": 16
+        },
+        {
+          "args": "--model Dual2 --p95",
+          "status": "pass",
+          "hits": 8,
+          "boxes": 16
+        },
+        {
+          "args": "--model Dual3",
+          "status": "pass",
+          "hits": 8,
+          "boxes": 16
+        },
+        {
+          "args": "--model Dual3 --p95",
+          "status": "pass",
+          "hits": 8,
+          "boxes": 16
+        },
+        {
+          "args": "--model V2ORT",
+          "status": "pass",
+          "hits": 8,
+          "boxes": 15
+        },
+        {
+          "args": "--model V2ORT --p95",
+          "status": "pass",
+          "hits": 8,
+          "boxes": 15
+        },
+        {
+          "args": "--model V21",
+          "status": "pass",
+          "hits": 8,
+          "boxes": 15
+        },
+        {
+          "args": "--model V21 --p95",
+          "status": "pass",
+          "hits": 8,
+          "boxes": 15
+        },
+        {
+          "args": "--model V3B",
+          "status": "pass",
+          "hits": 8,
+          "boxes": 15
+        },
+        {
+          "args": "--model V3B --p95",
+          "status": "pass",
+          "hits": 8,
+          "boxes": 15
+        },
+        {
+          "args": "--model V31",
+          "status": "pass",
+          "hits": 8,
+          "boxes": 15
+        },
+        {
+          "args": "--model V31 --p95",
+          "status": "pass",
+          "hits": 8,
+          "boxes": 15
+        },
+        {
+          "args": "--model V32",
+          "status": "pass",
+          "hits": 8,
+          "boxes": 15
+        },
+        {
+          "args": "--model V32 --p95",
+          "status": "pass",
+          "hits": 8,
+          "boxes": 15
+        }
+      ]
+    },
+    "K10-Lite-ESEKF": {
+      "file": "K10-Lite-ESEKF-Windows-x64.zip",
+      "sha256": "fa8ec4a235c12d0ed4a44906f820be4609feb000de2483ff4446ca443d1ef851",
+      "tests": [
+        {
+          "args": "default",
+          "status": "pass",
+          "hits": 8,
+          "boxes": 16
+        }
+      ]
+    },
+    "K10-Lite": {
+      "file": "K10-Lite-Windows-x64.zip",
+      "sha256": "4deca1a04908ca34590dd85a2468936a421c59aa73501a7a797588691f3fff49",
+      "tests": [
+        {
+          "args": "--mode fast",
+          "status": "pass",
+          "hits": 8,
+          "boxes": 16
+        },
+        {
+          "args": "--mode edge",
+          "status": "pass",
+          "hits": 8,
+          "boxes": 16
+        },
+        {
+          "args": "--mode pure",
+          "status": "pass",
+          "hits": 8,
+          "boxes": 16
+        }
+      ]
+    },
+    "K10-ONNX": {
+      "file": "K10-ONNX-Windows-x64.zip",
+      "sha256": "24d34eb9a76806b231c2d105f8f84e7d17b133ebd50c5db042b64493229f3d17",
+      "tests": [
+        {
+          "args": "default",
+          "status": "pass",
+          "hits": 8,
+          "boxes": 16
+        }
+      ]
+    },
+    "K10-OpenVINO": {
+      "file": "K10-OpenVINO-Windows-x64.zip",
+      "sha256": "4ba96b392f6e2cce16dfe082d0674f0fb2f098941e9f7f57a39d9f5d2a0cbe44",
+      "tests": [
+        {
+          "args": "--mode compact",
+          "status": "pass",
+          "hits": 8,
+          "boxes": 16
+        },
+        {
+          "args": "--mode split",
+          "status": "pass",
+          "hits": 8,
+          "boxes": 16
+        }
+      ]
+    },
+    "K10-V4": {
+      "file": "K10-V4-Windows-x64.zip",
+      "sha256": "7a8feaa3c12de1b023f50152fd98629b68aa00b4ae2ff5e63cf961d513750f31",
+      "tests": [
+        {
+          "args": "default",
+          "status": "pass",
+          "hits": 8,
+          "boxes": 16
+        }
+      ]
+    },
+    "K10-V41": {
+      "file": "K10-V41-Windows-x64.zip",
+      "sha256": "f9e8876990dcd490cb5e634c141145dde52760361739350caf511d056d791d22",
+      "tests": [
+        {
+          "args": "default",
+          "status": "pass",
+          "hits": 8,
+          "boxes": 16
+        }
+      ]
+    },
+    "K10-V42": {
+      "file": "K10-V42-Windows-x64.zip",
+      "sha256": "72d7f8cee8d4b0b1697e264349df7b1b4bfd0fd55bc185b2de566a5bad3d8e1b",
+      "tests": [
+        {
+          "args": "default",
+          "status": "pass",
+          "hits": 8,
+          "boxes": 16
+        }
+      ]
+    },
+    "Lite120": {
+      "file": "Lite120-Windows-x64.zip",
+      "sha256": "e64dee4354c2c283d42a2f15d270b3a90b021f0b55b5fcb6fb51d375d35edc4c",
+      "tests": [
+        {
+          "args": "--mode hybrid",
+          "status": "pass",
+          "hits": 8,
+          "boxes": 13
+        },
+        {
+          "args": "--mode int8",
+          "status": "pass",
+          "hits": 8,
+          "boxes": 13
+        },
+        {
+          "args": "--mode fp32",
+          "status": "pass",
+          "hits": 8,
+          "boxes": 15
+        }
+      ]
+    },
+    "V22-Lite-OpenVINO": {
+      "file": "V22-Lite-OpenVINO-Windows-x64.zip",
+      "sha256": "c877dfe891eef18dcdcefd26dc42d528949a33278364733dbefc3079410532a2",
+      "tests": [
+        {
+          "args": "default",
+          "status": "pass",
+          "hits": 8,
+          "boxes": 15
+        }
+      ]
+    }
+  }
+}

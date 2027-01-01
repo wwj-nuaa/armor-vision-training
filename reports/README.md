@@ -1,5 +1,7 @@
 # 装甲板视觉模型功能测试
 
+[跨平台下载与逐配置测试](platforms.md) · [Windows 和 Ubuntu 使用说明](../portability/README.md)
+
 | 测试范围 | 结果与边界 | 入口 |
 |---|---|---|
 | 基础版 12 包 | 匿名下载、完整性校验、独立解压和 Windows CPU 推理。双模型核对视频标记，未逐项核对文字 | [逐包结果](original.md) · [下载](https://github.com/wwj-nuaa/armor-vision-training/releases/tag/models-v1) |

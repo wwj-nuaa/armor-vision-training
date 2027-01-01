@@ -1,0 +1,405 @@
+{
+  "platform": "Ubuntu-22.04-x64",
+  "os": "Linux-6.8.0-1077-azure-x86_64-with-glibc2.35",
+  "python": "3.11.18",
+  "frames": 8,
+  "video_sha256": "edecbe047e4ee04f6d682e094fb27b4891bc8c950a98e89dfb3baf8216790235",
+  "packages": {
+    "Armor-P2": {
+      "file": "Armor-P2-Ubuntu-22.04-x64.zip",
+      "sha256": "f7028a9e5552ac443fa67e7916afce4c39e1d0ba6beb796440c8226c7f82b878",
+      "tests": [
+        {
+          "args": "default",
+          "status": "pass",
+          "hits": 8,
+          "boxes": 9
+        }
+      ]
+    },
+    "ArmorFCN-V2": {
+      "file": "ArmorFCN-V2-Ubuntu-22.04-x64.zip",
+      "sha256": "926ba21166bb87ce9fae9ea728806b4d01aa0b9adbc83699eaae067538332a2b",
+      "tests": [
+        {
+          "args": "default",
+          "status": "pass",
+          "hits": 8,
+          "boxes": 15
+        }
+      ]
+    },
+    "ArmorFCN-V2.1": {
+      "file": "ArmorFCN-V2.1-Ubuntu-22.04-x64.zip",
+      "sha256": "ae8968a30d344d9d9b930e2b31d102dafc37e6a0107427f3edfe548af288fd44",
+      "tests": [
+        {
+          "args": "default",
+          "status": "pass",
+          "hits": 8,
+          "boxes": 15
+        }
+      ]
+    },
+    "ArmorFCN-V2.2-Lite": {
+      "file": "ArmorFCN-V2.2-Lite-Ubuntu-22.04-x64.zip",
+      "sha256": "15dad7fea5737e0a224a67ea4d6c5c7ebac1d6dba458d49983bac606fdbff641",
+      "tests": [
+        {
+          "args": "default",
+          "status": "pass",
+          "hits": 8,
+          "boxes": 13
+        }
+      ]
+    },
+    "ArmorFCN-V2.2-S": {
+      "file": "ArmorFCN-V2.2-S-Ubuntu-22.04-x64.zip",
+      "sha256": "41c78bd8aa6b1ebde29582d37e696a6beeaa8e53a6f86ebee937a9e88863bc15",
+      "tests": [
+        {
+          "args": "default",
+          "status": "pass",
+          "hits": 8,
+          "boxes": 16
+        }
+      ]
+    },
+    "ArmorFCN-V3-B": {
+      "file": "ArmorFCN-V3-B-Ubuntu-22.04-x64.zip",
+      "sha256": "4d06cc703e8dd55758475af475b2af30b9419d1d9773f6dde6ac7e77643a55ce",
+      "tests": [
+        {
+          "args": "default",
+          "status": "pass",
+          "hits": 8,
+          "boxes": 15
+        }
+      ]
+    },
+    "ArmorFCN-V3.1": {
+      "file": "ArmorFCN-V3.1-Ubuntu-22.04-x64.zip",
+      "sha256": "a7ce1d6c805fd63f3b8581e6e356fe4b875f907d58de63d3fd08103f1e4f236d",
+      "tests": [
+        {
+          "args": "default",
+          "status": "pass",
+          "hits": 8,
+          "boxes": 15
+        }
+      ]
+    },
+    "ArmorFCN-V3.2": {
+      "file": "ArmorFCN-V3.2-Ubuntu-22.04-x64.zip",
+      "sha256": "6f8e19e634934ec07fce8341e952e4bfe4789b7d5260ff880fd68cbd935fc3c2",
+      "tests": [
+        {
+          "args": "default",
+          "status": "pass",
+          "hits": 8,
+          "boxes": 15
+        }
+      ]
+    },
+    "ArmorVision": {
+      "file": "ArmorVision-Ubuntu-22.04-x64.zip",
+      "sha256": "e2470f138c7a72b2b1b85b5d769db048a89773f313b4c33f5212ed52b2ce1f40",
+      "tests": [
+        {
+          "args": "default",
+          "status": "pass",
+          "hits": 8,
+          "boxes": 16
+        }
+      ]
+    },
+    "Dual-V1": {
+      "file": "Dual-V1-Ubuntu-22.04-x64.zip",
+      "sha256": "1f1813c53f54e378f09bad4aa2f660e19b46fdf961899e26ba5b274810bf8d3d",
+      "tests": [
+        {
+          "args": "default",
+          "status": "pass",
+          "hits": 8,
+          "boxes": 16
+        }
+      ]
+    },
+    "Dual-V2": {
+      "file": "Dual-V2-Ubuntu-22.04-x64.zip",
+      "sha256": "8ff47c3803b4ae85576f5c38017e61919296f72e04613971eff939bb0664599b",
+      "tests": [
+        {
+          "args": "default",
+          "status": "pass",
+          "hits": 8,
+          "boxes": 16
+        }
+      ]
+    },
+    "Dual-V3": {
+      "file": "Dual-V3-Ubuntu-22.04-x64.zip",
+      "sha256": "d4736f95f9912d85c0e3740405bb2f959e9604703ac1e2705ce42bc00e4f325e",
+      "tests": [
+        {
+          "args": "default",
+          "status": "pass",
+          "hits": 8,
+          "boxes": 16
+        }
+      ]
+    },
+    "Fast10": {
+      "file": "Fast10-Ubuntu-22.04-x64.zip",
+      "sha256": "c76e8b76aad03d85b0012c7993b1d0cdf53c041a9b8792ba6bff0edcf5675ff2",
+      "tests": [
+        {
+          "args": "--model Lite",
+          "status": "pass",
+          "hits": 8,
+          "boxes": 13
+        },
+        {
+          "args": "--model S",
+          "status": "pass",
+          "hits": 8,
+          "boxes": 16
+        },
+        {
+          "args": "--model Dual1",
+          "status": "pass",
+          "hits": 8,
+          "boxes": 16
+        },
+        {
+          "args": "--model Dual1 --p95",
+          "status": "pass",
+          "hits": 8,
+          "boxes": 16
+        },
+        {
+          "args": "--model Dual2",
+          "status": "pass",
+          "hits": 8,
+          "boxes": 16
+        },
+        {
+          "args": "--model Dual2 --p95",
+          "status": "pass",
+          "hits": 8,
+          "boxes": 16
+        },
+        {
+          "args": "--model Dual3",
+          "status": "pass",
+          "hits": 8,
+          "boxes": 16
+        },
+        {
+          "args": "--model Dual3 --p95",
+          "status": "pass",
+          "hits": 8,
+          "boxes": 16
+        },
+        {
+          "args": "--model V2ORT",
+          "status": "pass",
+          "hits": 8,
+          "boxes": 15
+        },
+        {
+          "args": "--model V2ORT --p95",
+          "status": "pass",
+          "hits": 8,
+          "boxes": 15
+        },
+        {
+          "args": "--model V21",
+          "status": "pass",
+          "hits": 8,
+          "boxes": 15
+        },
+        {
+          "args": "--model V21 --p95",
+          "status": "pass",
+          "hits": 8,
+          "boxes": 15
+        },
+        {
+          "args": "--model V3B",
+          "status": "pass",
+          "hits": 8,
+          "boxes": 15
+        },
+        {
+          "args": "--model V3B --p95",
+          "status": "pass",
+          "hits": 8,
+          "boxes": 15
+        },
+        {
+          "args": "--model V31",
+          "status": "pass",
+          "hits": 8,
+          "boxes": 15
+        },
+        {
+          "args": "--model V31 --p95",
+          "status": "pass",
+          "hits": 8,
+          "boxes": 15
+        },
+        {
+          "args": "--model V32",
+          "status": "pass",
+          "hits": 8,
+          "boxes": 15
+        },
+        {
+          "args": "--model V32 --p95",
+          "status": "pass",
+          "hits": 8,
+          "boxes": 15
+        }
+      ]
+    },
+    "K10-Lite-ESEKF": {
+      "file": "K10-Lite-ESEKF-Ubuntu-22.04-x64.zip",
+      "sha256": "f55195c41254b303f9674ec1cb18f60845d76045efdbc196312f923abceedae4",
+      "tests": [
+        {
+          "args": "default",
+          "status": "pass",
+          "hits": 8,
+          "boxes": 16
+        }
+      ]
+    },
+    "K10-Lite": {
+      "file": "K10-Lite-Ubuntu-22.04-x64.zip",
+      "sha256": "acf844b427ebe0aa230d5c493396779198ae5caf411270466212b2b827c8c1dc",
+      "tests": [
+        {
+          "args": "--mode fast",
+          "status": "pass",
+          "hits": 8,
+          "boxes": 16
+        },
+        {
+          "args": "--mode edge",
+          "status": "pass",
+          "hits": 8,
+          "boxes": 16
+        },
+        {
+          "args": "--mode pure",
+          "status": "pass",
+          "hits": 8,
+          "boxes": 16
+        }
+      ]
+    },
+    "K10-ONNX": {
+      "file": "K10-ONNX-Ubuntu-22.04-x64.zip",
+      "sha256": "7e73ac6bba665ab1600313da198cd5957742ad5f51cb5c635431d09e91679429",
+      "tests": [
+        {
+          "args": "default",
+          "status": "pass",
+          "hits": 8,
+          "boxes": 16
+        }
+      ]
+    },
+    "K10-OpenVINO": {
+      "file": "K10-OpenVINO-Ubuntu-22.04-x64.zip",
+      "sha256": "5164019971c7e0c92292d15e53ea19b824fde0d9ad4e3d604a4cb9c566a835ce",
+      "tests": [
+        {
+          "args": "--mode compact",
+          "status": "pass",
+          "hits": 8,
+          "boxes": 16
+        },
+        {
+          "args": "--mode split",
+          "status": "pass",
+          "hits": 8,
+          "boxes": 16
+        }
+      ]
+    },
+    "K10-V4": {
+      "file": "K10-V4-Ubuntu-22.04-x64.zip",
+      "sha256": "28a7eec8e6dba8d3976a6b5d66e368db8e30dfb83253f80fc9a13ef89785cf65",
+      "tests": [
+        {
+          "args": "default",
+          "status": "pass",
+          "hits": 8,
+          "boxes": 16
+        }
+      ]
+    },
+    "K10-V41": {
+      "file": "K10-V41-Ubuntu-22.04-x64.zip",
+      "sha256": "324e91b08522e06c44881a5a9486102d7e84559da275932c9e42f64504664266",
+      "tests": [
+        {
+          "args": "default",
+          "status": "pass",
+          "hits": 8,
+          "boxes": 16
+        }
+      ]
+    },
+    "K10-V42": {
+      "file": "K10-V42-Ubuntu-22.04-x64.zip",
+      "sha256": "a044252ce1371673f8d150318d002b4c0635b2659f48adadc8ae96649371212c",
+      "tests": [
+        {
+          "args": "default",
+          "status": "pass",
+          "hits": 8,
+          "boxes": 16
+        }
+      ]
+    },
+    "Lite120": {
+      "file": "Lite120-Ubuntu-22.04-x64.zip",
+      "sha256": "5a7ab078c5ee29b05f0905b688af63e99d352b1bdd7d378540e4b9d879452923",
+      "tests": [
+        {
+          "args": "--mode hybrid",
+          "status": "pass",
+          "hits": 8,
+          "boxes": 15
+        },
+        {
+          "args": "--mode int8",
+          "status": "pass",
+          "hits": 8,
+          "boxes": 15
+        },
+        {
+          "args": "--mode fp32",
+          "status": "pass",
+          "hits": 8,
+          "boxes": 16
+        }
+      ]
+    },
+    "V22-Lite-OpenVINO": {
+      "file": "V22-Lite-OpenVINO-Ubuntu-22.04-x64.zip",
+      "sha256": "81651493274f9fcdb78cfb6bce6f26accbba0e0a6652e4eac4c725bc558187c0",
+      "tests": [
+        {
+          "args": "default",
+          "status": "pass",
+          "hits": 8,
+          "boxes": 16
+        }
+      ]
+    }
+  }
+}
