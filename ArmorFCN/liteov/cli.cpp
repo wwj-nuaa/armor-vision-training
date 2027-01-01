@@ -1,7 +1,19 @@
 #define LITE_CLIENT
 #include "lite.h"
+#ifdef _WIN32
 #include <io.h>
 #include <fcntl.h>
+#define LITE_MAIN wmain
+#define LITE_TEXT(x) L##x
+#define LITE_INT _wtoi
+#define LITE_REAL _wtof
+#else
+#define LITE_MAIN main
+#define LITE_TEXT(x) x
+#define LITE_INT std::atoi
+#define LITE_REAL std::atof
+#endif
+#include <string>
 #include <cstdio>
 #include <cstdlib>
 #include <vector>
@@ -9,16 +21,18 @@
 #include <numeric>
 #include <filesystem>
 #include <memory>
-int wmain(int argc,wchar_t** argv){
+int LITE_MAIN(int argc,LitePathChar** argv){
     if(argc<4){fprintf(stderr,"Usage: lite_cli width height fps [detector_threads=4] < frames.bgr > predictions.jsonl\n");return 2;}
-    int w=_wtoi(argv[1]),h=_wtoi(argv[2]),threads=argc>=5?_wtoi(argv[4]):4;
-    double fps=_wtof(argv[3]);
+    int w=LITE_INT(argv[1]),h=LITE_INT(argv[2]),threads=argc>=5?LITE_INT(argv[4]):4;
+    double fps=LITE_REAL(argv[3]);
     if(w<4||h<3||w>16384||h>16384||h*4>w*3||fps<=0||threads<=0)return 2;
     auto dir=std::filesystem::absolute(argv[0]).parent_path();
-    std::unique_ptr<void,decltype(&lite_destroy)> engine(lite_create((dir/L"Lite.onnx").c_str(),(dir/L"tiny.onnx").c_str(),threads),lite_destroy);
+    std::unique_ptr<void,decltype(&lite_destroy)> engine(lite_create((dir/LITE_TEXT("Lite.onnx")).c_str(),(dir/LITE_TEXT("tiny.onnx")).c_str(),threads),lite_destroy);
     if(!engine){fprintf(stderr,"%s\n",lite_error());return 3;}
     lite_reset(engine.get(),fps);
+#ifdef _WIN32
     _setmode(_fileno(stdin),_O_BINARY);
+#endif
     std::vector<unsigned char> frame(size_t(w)*h*3);
     double a[256][12],ms[7];std::vector<double> latency;
     int id=0;

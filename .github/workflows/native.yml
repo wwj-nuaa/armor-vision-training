@@ -1,0 +1,28 @@
+name: Ubuntu 22.04 native CPU
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: |
+          cat /etc/os-release
+          python -m pip install openvino==2026.5.1
+          OV=$(python -c "import openvino,pathlib; print(pathlib.Path(openvino.__file__).parent)")
+          ls "$OV/libs"
+          cmake -S portability -B build -DOpenVINO_DIR="$OV/cmake" -DCMAKE_BUILD_TYPE=Release
+          cmake --build build -j2
+          cmake --install build --prefix "$PWD/native"
+          ldd native/lite120
+      - uses: actions/upload-artifact@v4
+        with:
+          name: native
+          path: native/

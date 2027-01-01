@@ -36,8 +36,8 @@ struct Engine{
     ov::InferRequest det,cls;
     Tracker tr;
     unique_ptr<Resize> r;
-    Engine(const wchar_t* path,const wchar_t* tiny,int threads){
-        auto init=[&](const wchar_t* f,int n,bool digit){
+    Engine(const LitePathChar* path,const LitePathChar* tiny,int threads){
+        auto init=[&](const LitePathChar* f,int n,bool digit){
             auto m=core.read_model(filesystem::path(f));
             if(digit)m->reshape(ov::PartialShape{1,1,48,48});
             if(m->input().get_shape()!=(digit?ov::Shape{1,1,48,48}:ov::Shape{1,3,H,W})||
@@ -92,7 +92,7 @@ struct Engine{
         return int(b.size());
     }
 };
-API void* lite_create(const wchar_t* det,const wchar_t* digit,int threads){
+API void* lite_create(const LitePathChar* det,const LitePathChar* digit,int threads){
     try{return new Engine(det,digit,threads);}catch(const exception& e){error_text=e.what();return nullptr;}
 }
 API void lite_reset(void* ctx,double fps){

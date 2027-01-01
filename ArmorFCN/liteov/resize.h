@@ -62,7 +62,11 @@ struct Resize {
         }
     }
 };
-extern "C" __declspec(dllexport) void prep(const byte8* src,int w,int h,int stride,float* dst){
+extern "C"
+#ifdef _WIN32
+__declspec(dllexport)
+#endif
+void prep(const byte8* src,int w,int h,int stride,float* dst){
     static thread_local Resize r(w,h);
     if(w!=r.w||h!=r.h)r=Resize(w,h);
     r.apply(src,stride,dst);
