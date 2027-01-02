@@ -1,5 +1,7 @@
 # 装甲板视觉模型功能测试
 
+[实验报告与对比数据](../experiments/README.md)
+
 **[Fast10 v2 下载与测试报告](fast10-v2.md)** · [Windows](https://github.com/wwj-nuaa/armor-vision-training/releases/download/fast10-v2/Fast10-Windows-x64.zip) · [Ubuntu 22.04](https://github.com/wwj-nuaa/armor-vision-training/releases/download/fast10-v2/Fast10-Ubuntu-22.04-x64.zip)。本次更新 8 种 CPU 推理配置，原版下载仍保留。
 
 [跨平台下载与逐配置测试](platforms.md) · [Windows 和 Ubuntu 使用说明](../portability/README.md)
@@ -13,6 +15,8 @@
 两批功能抽测均使用 3 米平视短片。每帧可能出现多个目标，至少一个匹配不能说明其余目标都正确。选择模型时还应查看下方包含漏检、误检和耗时的历史报告。测试用视频、训练图像及标注未上传。
 
 ## 历史实测
+
+[ArmorFCN 共同帧对比](history/ArmorFCN_CPU共同帧对比报告.md) · [本地复核步骤](../evaluation/README.md)
 
 | 对比项目 | 数据及用途 |
 |---|---|

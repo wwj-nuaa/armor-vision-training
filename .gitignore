@@ -26,3 +26,7 @@ __pycache__/
 .venv/
 /dual/pilot*
 /dual/runs/pose/runs/pilot/
+
+# Local evaluation inputs, personal notes and logs
+/local/
+/evaluation/*/

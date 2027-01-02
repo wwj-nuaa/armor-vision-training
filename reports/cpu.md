@@ -68,7 +68,7 @@
 ## 复现与计时
 
 - 按 ArmorFCN/fast10/inputs.json 的 8 段视频，每段在 12.5%、37.5%、62.5%、87.5% 位置向前移 4 帧，各取连续 8 帧。v04、v07 为 5 米红 7、蓝 4，v12、v14 为 2 米红 4、蓝 1，v20、v22、v31、v35 为 3 米红 1、红 3、蓝 3、蓝 7。
-- 全部使用 4K 原图同一裁切区域 x=300,3540)，y=[680,2060)，无损缓存。各模型自行缩放，armor_vision 默认先拉伸至 1920×1080，再以 imgsz 960、置信度 0.25 推理，输入比例与其原生整帧不同。P2 用配套 ONNX，置信度 0.36、NMS 0.45。PT 与 ONNX 同权重不重复计，训练中间检查点、独立分类头、不同精度与部署后端不另列。
+- 全部使用 4K 原图同一裁切区域 x=[300,3540)，y=[680,2060)，无损缓存。各模型自行缩放，armor_vision 默认先拉伸至 1920×1080，再以 imgsz 960、置信度 0.25 推理，输入比例与其原生整帧不同。P2 用配套 ONNX，置信度 0.36、NMS 0.45。PT 与 ONNX 同权重不重复计，训练中间检查点、独立分类头、不同精度与部署后端不另列。
 - 原有 10 个主版本调用 ArmorFCN/cpu_sample.py 的 cases。K10 使用 K10_pose.onnx，分数大于 0.28，Lite 和 Aug 使用 480 宽导出及 Tiny 分类头，沿用位姿后处理，耗时含位姿计算。只评估二维识别。
 - 每模型先预热 6 帧，跟踪器每 8 帧重置。计时含模型预处理、推理、分类及后处理，不含解码、公共裁切、加载、绘制或写盘。FPS = 1000 / 平均毫秒，P95 是单帧延迟第 95 百分位。单轮实测，各实现保留各自线程配置，反映本机程序表现。PyTorch 2.13.0+cpu、ONNX Runtime 1.29.0、OpenCV 5.0.0。
-- 在项目根目录依次运行 `python -X utf8 benchmark_cpu/run.py`、`python -X utf8 benchmark_cpu/run.py extra`、`python -X utf8 benchmark_cpu/score.py`。每个 JSONL 记录视频编号、帧号、毫秒和原始预测。[分视频统计 含各项分子分母。文字结论对应本次实测。
+- 在项目根目录依次运行 `python -X utf8 evaluation/benchmark_cpu/run.py`、`python -X utf8 evaluation/benchmark_cpu/run.py extra`、`python -X utf8 evaluation/benchmark_cpu/score.py`。每个 JSONL 记录视频编号、帧号、毫秒和原始预测。分视频统计含各项分子分母。文字结论对应本次实测。
