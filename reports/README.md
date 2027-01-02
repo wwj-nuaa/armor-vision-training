@@ -1,5 +1,7 @@
 # 装甲板视觉模型功能测试
 
+**[Fast10 v2 下载与测试报告](fast10-v2.md)** · [Windows](https://github.com/wwj-nuaa/armor-vision-training/releases/download/fast10-v2/Fast10-Windows-x64.zip) · [Ubuntu 22.04](https://github.com/wwj-nuaa/armor-vision-training/releases/download/fast10-v2/Fast10-Ubuntu-22.04-x64.zip)。本次更新 8 种 CPU 推理配置，原版下载仍保留。
+
 [跨平台下载与逐配置测试](platforms.md) · [Windows 和 Ubuntu 使用说明](../portability/README.md)
 
 | 测试范围 | 结果与边界 | 入口 |

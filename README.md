@@ -1,5 +1,7 @@
 # 装甲板视觉模型训练与部署
 
+**[Fast10 v2 下载与测试报告](reports/fast10-v2.md)** · [Windows](https://github.com/wwj-nuaa/armor-vision-training/releases/download/fast10-v2/Fast10-Windows-x64.zip) · [Ubuntu 22.04](https://github.com/wwj-nuaa/armor-vision-training/releases/download/fast10-v2/Fast10-Ubuntu-22.04-x64.zip)。本次更新 8 种 CPU 推理配置，原版下载仍保留。
+
 **[按模型选择 Windows 或 Ubuntu 22.04 运行包](reports/platforms.md)** · [安装和使用说明](portability/README.md) · [跨平台 Release](https://github.com/wwj-nuaa/armor-vision-training/releases/tag/platforms-v1)
 
 新用户请从上方表格选择模型和系统。22 个模型均提供 x64 CPU 版，解压后按包内 README 安装 Python 3.11 依赖，用 `python run_model.py input.mp4 result.jsonl` 推理。K10 跨平台版无需 Intel 核显。下方基础版与扩展版保留原始接口、硬件要求和训练资料。

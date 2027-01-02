@@ -1,5 +1,7 @@
 # Windows 与 Ubuntu 22.04 逐包功能测试
 
+**[Fast10 v2 下载与测试报告](fast10-v2.md)** · [Windows](https://github.com/wwj-nuaa/armor-vision-training/releases/download/fast10-v2/Fast10-Windows-x64.zip) · [Ubuntu 22.04](https://github.com/wwj-nuaa/armor-vision-training/releases/download/fast10-v2/Fast10-Ubuntu-22.04-x64.zip)。本次更新 8 种 CPU 推理配置，原版下载仍保留。
+
 [下载全部运行包](https://github.com/wwj-nuaa/armor-vision-training/releases/tag/platforms-v1) · [44 个 ZIP 的 SHA-256](platforms/SHA256SUMS.txt) · [查看测试任务](https://github.com/wwj-nuaa/armor-vision-training/actions/runs/53166083250) · [原始精度和速度测试](README.md)
 
 **22 个模型包分别在 Windows 和 Ubuntu 22.04 上完成解压与 CPU 推理。** 每个系统检查 44 种配置。这里的通过表示命令执行成功，输出帧数和帧号符合输入，JSON 数值有限，检测结果包含预期字段，且整段视频中检出了目标。每个系统以同一段 8 帧合成视频作功能检查。Windows 另用本地 32 帧实拍视频复核。测试不涵盖 CUDA、核显加速、ARM、实机帧率或姿态精度。
